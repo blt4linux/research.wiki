@@ -4,4 +4,4 @@ Using the PAYDAY 2 bundle tool, you can extract the contents of PAYDAY 2's asset
 
 A decompiled and cleaned-up implementation of the hashing function: [Gist](https://gist.github.com/ZNixian/54e7a23ff36cc4756cbd783f304d7cd6).
 
-Internally, hashes are represented by [IDString]() objects.
+Internally, hashes are represented by [[dsl::IDString]] objects.
