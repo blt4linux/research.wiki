@@ -1,0 +1,1 @@
+IDString represents the hash of a string, as used to access items inside PAYDAY 2's asset database, storing [[Asset Hashes]].
